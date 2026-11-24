@@ -778,7 +778,7 @@ if(COMMAND_MOFA[2,2] == "YES") {
         )
         
         if (!is.na(PRAMIGO_RESUME) && !(PRAMIGO_RESUME %in% c("off", ""))) {
-          common_args <- c(common_args, "--resume", PRAMIGO_RESUME)
+          common_args <- c(common_args, "--resume")
         }
         
         if (length(idx_integration) == 2) {
